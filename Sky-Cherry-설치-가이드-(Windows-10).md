@@ -6,6 +6,7 @@
 
 #### Install Node.js (10.13.0 LTS)
 - Download : https://nodejs.org/en/
+* "Automatically install the necessary tools..." Check
 
 #### Install Geth
 - Download : https://geth.ethereum.org/downloads/
