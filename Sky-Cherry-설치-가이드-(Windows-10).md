@@ -82,6 +82,6 @@ npm start
 ```
 cd frontend
 del browserslist
-del browserslist
+del browserslist.cmd
 ```
 
