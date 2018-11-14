@@ -54,3 +54,34 @@ Start server
 ```
 npm start
 ```
+
+### 오류 대응 방법 
+#### BrowserslistError
+- 오류 내용
+```
+{ BrowserslistError: C:\sky-cherry\sky-cherry\frontend contains both browserslist and package.json with browsers
+    at C:\sky-cherry\sky-cherry\frontend\node_modules\autoprefixer\node_modules\browserslist\node.js:189:15
+    at eachParent (C:\sky-cherry\sky-cherry\frontend\node_modules\autoprefixer\node_modules\browserslist\node.js:43:18)
+    at Object.findConfig (C:\sky-cherry\sky-cherry\frontend\node_modules\autoprefixer\node_modules\browserslist\node.js:172:20)
+    at Object.loadConfig (C:\sky-cherry\sky-cherry\frontend\node_modules\autoprefixer\node_modules\browserslist\node.js:126:37)
+    at browserslist (C:\sky-cherry\sky-cherry\frontend\node_modules\autoprefixer\node_modules\browserslist\index.js:194:22)
+    at Browsers.parse (C:\sky-cherry\sky-cherry\frontend\node_modules\autoprefixer\lib\browsers.js:61:16)
+    at new Browsers (C:\sky-cherry\sky-cherry\frontend\node_modules\autoprefixer\lib\browsers.js:52:30)
+    at loadPrefixes (C:\sky-cherry\sky-cherry\frontend\node_modules\autoprefixer\lib\autoprefixer.js:70:24)
+    at plugin (C:\sky-cherry\sky-cherry\frontend\node_modules\autoprefixer\lib\autoprefixer.js:81:24)
+    at LazyResult.run (C:\sky-cherry\sky-cherry\frontend\node_modules\postcss\lib\lazy-result.js:277:20)
+    at LazyResult.asyncTick (C:\sky-cherry\sky-cherry\frontend\node_modules\postcss\lib\lazy-result.js:192:32)
+    at LazyResult.asyncTick (C:\sky-cherry\sky-cherry\frontend\node_modules\postcss\lib\lazy-result.js:204:22)
+    at C:\sky-cherry\sky-cherry\frontend\node_modules\postcss\lib\lazy-result.js:197:27
+  name: 'BrowserslistError',
+  message:
+   'C:\\sky-cherry\\sky-cherry\\frontend contains both browserslist and package.json with browsers',
+  browserslist: true }
+```
+- 대응 방법 
+```
+cd frontend
+del browserslist
+del browserslist
+```
+
