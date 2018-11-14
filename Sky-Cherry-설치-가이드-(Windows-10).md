@@ -11,6 +11,11 @@
 #### Install Geth
 - Download : https://geth.ethereum.org/downloads/
 
+Start Geth
+```
+geth --rpc --rinkeby
+```
+
 #### Install MongoDB
 - Download : https://www.mongodb.com/download-center/community
 - 참고 사이드 : http://twinw.tistory.com/205
