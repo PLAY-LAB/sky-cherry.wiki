@@ -37,8 +37,12 @@ cd sky-cherry
 Install dependencies
 ```
 npm install
-npm install --prefix backend/
-npm install --prefix frontend/
+cd backend
+npm install
+cd ..
+cd frontend
+npm install
+cd ..
 ```
 
 Set environment (vars)
