@@ -22,8 +22,8 @@ geth --rpc --rinkeby
 
 Start MongoDB
 ```
-cd C:\
-mkdir C:\mongodb\data\db
+mkdir C:\mongodb\data\db\
+cd "C:\Program Files\MongoDB\Server\4.0\bin"
 mongod.exe --dbpath "C:\mongodb\data\db" 
 ```
 
@@ -31,6 +31,7 @@ mongod.exe --dbpath "C:\mongodb\data\db"
 
 Clone the repo
 ```
+cd C:\
 git clone https://github.com/PLAY-LAB/sky-cherry.git
 cd sky-cherry
 ```
