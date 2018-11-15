@@ -1,15 +1,15 @@
 ### 구동 환경 설정 
 
 #### Install Git
-- Download : https://gethstore.blob.core.windows.net/builds/geth-windows-amd64-1.8.18-58632d44.exe
-- 참고 사이드 : http://library1008.tistory.com/51
+- Download : https://git-scm.com/download/win
+- Git 설치 가이드 : https://github.com/PLAY-LAB/sky-cherry/issues/105
 
 #### Install Node.js (10.13.0 LTS)
 - Download : https://nodejs.org/en/
-* "Automatically install the necessary tools..." Check
+- Node.js 설치 가이드 : https://github.com/PLAY-LAB/sky-cherry/issues/106
 
 #### Install Geth
-- Download : https://geth.ethereum.org/downloads/
+- Download : https://gethstore.blob.core.windows.net/builds/geth-windows-amd64-1.8.18-58632d44.exe
 
 Start Geth
 ```
