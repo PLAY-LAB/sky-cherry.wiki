@@ -1,7 +1,7 @@
 ### 구동 환경 설정 
 
 #### Install Git
-- Download : http://git-scm.com/download/win
+- Download : https://gethstore.blob.core.windows.net/builds/geth-windows-amd64-1.8.18-58632d44.exe
 - 참고 사이드 : http://library1008.tistory.com/51
 
 #### Install Node.js (10.13.0 LTS)
@@ -17,7 +17,7 @@ geth --rpc --rinkeby
 ```
 
 #### Install MongoDB
-- Download : https://www.mongodb.com/download-center/community
+- Download : https://fastdl.mongodb.org/win32/mongodb-win32-x86_64-2008plus-ssl-4.0.4-signed.msi
 - 참고 사이드 : http://twinw.tistory.com/205
 
 Start MongoDB
