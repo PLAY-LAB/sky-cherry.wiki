@@ -50,7 +50,7 @@ cd ..
 
 Set environment (vars)
 ```
-cp .env.example backend/.env
+move .env.example backend/.env
 ```
 
 Start server
