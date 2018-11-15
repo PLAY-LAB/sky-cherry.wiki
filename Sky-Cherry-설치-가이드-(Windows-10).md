@@ -10,7 +10,7 @@
 
 #### Install Geth
 - Download : https://gethstore.blob.core.windows.net/builds/geth-windows-amd64-1.8.18-58632d44.exe
-- 설치 가이드 :
+- 설치 가이드 : https://github.com/PLAY-LAB/sky-cherry/issues/109
 
 Start Geth
 ```
