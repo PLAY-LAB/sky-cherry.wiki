@@ -22,6 +22,7 @@ geth --rpc --rinkeby
 
 Start MongoDB
 ```
+cd C:\
 mkdir C:\mongodb\data\db
 mongod.exe --dbpath "C:\mongodb\data\db" 
 ```
