@@ -10,6 +10,7 @@
 
 #### Install Geth
 - Download : https://gethstore.blob.core.windows.net/builds/geth-windows-amd64-1.8.18-58632d44.exe
+- 설치 가이드 :
 
 Start Geth
 ```
@@ -18,7 +19,7 @@ geth --rpc --rinkeby
 
 #### Install MongoDB
 - Download : https://fastdl.mongodb.org/win32/mongodb-win32-x86_64-2008plus-ssl-4.0.4-signed.msi
-- 참고 사이드 : http://twinw.tistory.com/205
+- 설치 가이드 : https://github.com/PLAY-LAB/sky-cherry/issues/108
 
 Start MongoDB
 ```
