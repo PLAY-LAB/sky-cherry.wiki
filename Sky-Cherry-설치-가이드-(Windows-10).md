@@ -28,7 +28,7 @@ cd "C:\Program Files\MongoDB\Server\4.0\bin"
 mongod.exe --dbpath "C:\mongodb\data\db" 
 ```
 
-#### Install Robo 3T
+#### Install Robo 3T(MongoDB client)
 - Download : https://download.robomongo.org/1.2.1/windows/robo3t-1.2.1-windows-x86_64-3e50a65.exe
 - 설치 가이드 : https://github.com/PLAY-LAB/sky-cherry/issues/111
 - 사용 가이드 : https://github.com/PLAY-LAB/sky-cherry/issues/112
