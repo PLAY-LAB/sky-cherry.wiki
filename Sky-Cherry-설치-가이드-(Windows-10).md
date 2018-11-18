@@ -93,4 +93,10 @@ cd frontend
 del browserslist
 del browserslist.cmd
 ```
-
+#### Backend 빌드 오류
+- 오류 내용
+.NET Framework
+- 대응 방법 
+```
+npm install --global --production windows-build-tools
+```
