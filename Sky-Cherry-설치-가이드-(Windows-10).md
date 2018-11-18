@@ -14,7 +14,7 @@
 
 Start Geth
 ```
-geth --rpc --rinkeby (--datadir C:\ethereum)
+geth --rpc --rinkeby (--datadir D:\Ethereum\reinkeby)
 ```
 
 #### Install MongoDB
