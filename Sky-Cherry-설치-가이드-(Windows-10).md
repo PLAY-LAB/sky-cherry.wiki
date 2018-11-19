@@ -33,7 +33,7 @@ mongod.exe --dbpath "C:\mongodb\data\db"
 - 설치 가이드 : https://github.com/PLAY-LAB/sky-cherry/issues/111
 - 사용 가이드 : https://github.com/PLAY-LAB/sky-cherry/issues/112
 
-### 8080 Port 
+#### 8080 Port 
 - 설정 가이드 : https://github.com/PLAY-LAB/sky-cherry/issues/124
 
 ### Installing
