@@ -5,10 +5,7 @@ cd "C:\sky-cherry" && git pull
 
 # Option. 2
 ### Delete Project
-```
-cd C:\
-rd /s sky-cherry
-```
+C:\sky-cherry 폴더 삭제
 
 ### Installing
 
@@ -31,6 +28,7 @@ cd ..
 ```
 
 Set environment (vars)
+- **Slack에 있는 .env 복사하기**
 ```
 copy .env.example backend/.env
 ```
