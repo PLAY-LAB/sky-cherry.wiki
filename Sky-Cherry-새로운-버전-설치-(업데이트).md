@@ -1,3 +1,9 @@
+# Option. 1
+```
+cd "C:\sky-cherry" && git pull
+```
+
+# Option. 2
 ### Delete Project
 ```
 cd C:\
