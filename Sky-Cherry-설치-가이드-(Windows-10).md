@@ -57,6 +57,7 @@ cd ..
 ```
 
 Set environment (vars)
+- **Slack에 있는 .env 복사하기**
 ```
 copy .env.example backend/.env
 ```
