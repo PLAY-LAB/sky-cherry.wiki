@@ -8,6 +8,18 @@ npm start
 - 새로운 버전 확인
 ![default](https://user-images.githubusercontent.com/6688008/48966976-668c7900-f01d-11e8-9cd0-118ab13f28c7.png)
 
+# DB 스키마 변경시 
+- Robo 3T 실행 후 Sky Cherry 디비에 접속
+![default](https://user-images.githubusercontent.com/6688008/48967114-43fb5f80-f01f-11e8-9b2d-3002bbf6de2d.png)
+
+- Collections에 System을 제외한 모든 테이블 삭제
+![default](https://user-images.githubusercontent.com/6688008/48967115-43fb5f80-f01f-11e8-86d5-aa587a19db37.png)
+
+- Sky Cherry 실행 
+```
+cd C:\sky-cherry
+npm start
+```
 
 # 오류 대응 방법
 ## Source Update 오류 발생
