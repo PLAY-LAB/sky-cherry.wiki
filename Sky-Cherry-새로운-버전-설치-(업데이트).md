@@ -1,14 +1,17 @@
-# Source Update
+# 새로운 버전의 소스코드 반영
 ```
 cd "C:\sky-cherry" && git pull
+```
+# 실행
+- 실행 중지 후 재시작 권장
+```
 npm start
 ```
-
-# 실행 화면 
-- 새로운 버전 확인
+## 실행 화면
+- 좌측 상단 로고에 마우스를 오버하여 현재 버전 확인
 ![default](https://user-images.githubusercontent.com/6688008/48966976-668c7900-f01d-11e8-9cd0-118ab13f28c7.png)
 
-# DB 스키마 변경시 
+## DB 스키마 변경시 (필요시)
 - Robo 3T 실행 후 Sky Cherry 디비에 접속
 ![default](https://user-images.githubusercontent.com/6688008/48967114-43fb5f80-f01f-11e8-9b2d-3002bbf6de2d.png)
 
@@ -22,12 +25,12 @@ npm start
 ```
 
 # 오류 대응 방법
-## Source Update 오류 발생
-### Delete Project
+## 새로운 버전의 소스코드 반영 오류 발생시
+### 1. Delete Project
 C:\sky-cherry 폴더 삭제
 ![default](https://user-images.githubusercontent.com/6688008/48966866-ca15a700-f01b-11e8-95f2-5e05bfc51fc9.png)
 
-### Installing
+### 2. Installing
 
 Clone the repo
 ```
