@@ -50,7 +50,7 @@ cd ..
 Set environment (vars)
 - **Slack에 있는 .env 복사하기**
 ```
-copy C:\sky-cherry\.env.example C:\sky-cherry\backend/.env
+copy C:\sky-cherry\.env.example C:\sky-cherry\backend\.env
 ```
 
 Start server
