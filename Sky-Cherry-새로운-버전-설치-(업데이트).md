@@ -11,7 +11,7 @@ npm start
 - 좌측 상단 로고에 마우스를 오버하여 현재 버전 확인
 ![default](https://user-images.githubusercontent.com/6688008/48966976-668c7900-f01d-11e8-9cd0-118ab13f28c7.png)
 
-## DB 스키마 변경시 (필요시)
+## DB 초기화 (DB 스키마 변경으로 인해 필요시)
 - Robo 3T 실행 후 Sky Cherry 디비에 접속
 ![default](https://user-images.githubusercontent.com/6688008/48967114-43fb5f80-f01f-11e8-9b2d-3002bbf6de2d.png)
 
